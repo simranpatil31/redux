@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+
+
+.movie-card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 12px rgba(133, 221, 206, 0.3); /* pastel blue-green shadow */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #ffd1dc; /* pastel pink */
+  border-radius: 14px 14px 0 0;
+}
+
+.movie-card h3 {
+  margin: 12px 8px 8px;
+  font-size: 1rem;
+  text-align: center;
+  color: #072401; /* pastel green */
+  font-weight: bold;
+  flex-grow: 1;
+  font-weight: 700;
+}
+
+.movie-card button {
+  margin: 0 12px 14px;
+  width: calc(100% - 24px);
+  font-size: 0.9rem;
+  background-color: #ffadbc; /* pastel pink */
+  box-shadow: 0 3px 6px rgba(255, 173, 188, 0.6);
+  color: rgb(59, 2, 2);
+  border-radius: 10px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+

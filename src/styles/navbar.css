@@ -1,0 +1,67 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #98f1e7; /* pastel blue-green */
+  box-shadow: 0 2px 6px rgba(255, 173, 188, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-weight: 700;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.logo {
+  font-size: 1.6rem;
+  color: #2b0000;
+  letter-spacing: 1px;
+}
+
+.search-bar input[type="text"] {
+  width: 100%;
+  padding: 8px 14px;
+  border-radius: 25px 0 0 25px;
+  border: 2px solid #ffadbc; /* pastel pink */
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-bar input[type="text"]:focus {
+  border-color: #a0d995; /* pastel green */
+}
+
+.search-bar button {
+  border-radius: 0 25px 25px 0;
+  padding: 8px 14px;
+  background-color: #ffadbc; /* pastel pink */
+  box-shadow: none;
+  font-weight: 700;
+  border: none;
+  color: white;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  margin-right: 20px;
+  color: #1a0107;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.profile-icon {
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+

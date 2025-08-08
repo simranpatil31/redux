@@ -1,0 +1,64 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+
+.profile-page {
+  max-width: 700px;
+  margin: 30px auto 60px;
+  padding: 0 24px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  background: #ee3d66; /* pastel pink */
+  border-radius: 16px;
+  padding: 20px 24px;
+  box-shadow: 0 6px 12px rgba(133, 221, 206, 0.25);
+  margin-bottom: 30px;
+}
+
+.avatar-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #a0d995; /* pastel green */
+  margin-right: 24px;
+}
+
+.avatar-fallback {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #85d8ce; /* pastel blue-green */
+  color: white;
+  font-size: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 24px;
+  user-select: none;
+}
+
+.profile-info h2 {
+  margin: 0 0 6px;
+  color: #ffeef1; /* pastel pink */
+}
+
+.profile-info p.bio {
+  font-style: italic;
+  color: #0b3a34; /* pastel blue-green */
+}
+
+.profile-info p {
+  margin: 4px 0 0;
+  font-weight: 600;
+  color: #114b05; /* pastel green */
+}
+
+.movie-grid {
+  margin-top: 20px;
+}
+
